@@ -1,5 +1,18 @@
 # K5 · L3 · Track 1 · Day26 · AI Adoption & Change Management
 
+## Sản phẩm bài nộp (Nhóm 1 thành viên — Nguyễn Văn Quốc)
+
+> **Tình huống:** Công cụ AI **Sổ họp (Meeting Notes AI Assistant)** cho **Thành viên nhận việc** (nhóm dự án 3–5 người) trên 3 workflow `W1`–`W3`.  
+> **Quyết định đề xuất:** **SỬA** *(Chuẩn hóa nền & Chạy Pilot có điều kiện Mức 0→1 trên 15 nhóm — KHÔNG mở rộng ngay; đề xuất có điều kiện vì `M1`–`M7` ở trạng thái `Chưa đo` trên họp thật).*
+
+| Hồ sơ nộp bài | Đường dẫn | Nội dung chính |
+|---|---|---|
+| **Danh sách thành viên & đóng góp** *(bắt buộc)* | [TEAM.md](TEAM.md) | Thông tin nhóm 1 thành viên (`2A202603864`), ghi chú trung thực lý do không ghép nhóm và mục `INDIVIDUAL`. |
+| **Dashboard Hành Động v2** | [report/dashboard-v2.md](report/dashboard-v2.md) | Phạm vi & `W1`–`W3`, triệu chứng & đơn vị quan sát, quét 5 vùng, `A1`–`A2` có bằng chứng ẩn danh, 3 framework, Khối A, AS-IS/TO-BE, 3 lớp kiểm soát, lộ trình 30–60–90, Khối B (`M1`–`M7`) và luật quyết định. |
+| **Memo quyết định ngắn** | [report/decision-memo.md](report/decision-memo.md) | Quyết định **SỬA**, 5 ý lập luận đối chiếu dashboard, kế hoạch hành động 0–30 ngày, tự phản biện 4 câu hỏi và khai báo sử dụng AI. |
+
+---
+
 **Bài nhóm · 120 phút · mỗi nhóm nộp đúng một repo chung.** Nhóm trưởng fork repo đề bài và nộp link fork của nhóm. Thành viên không tạo repo nộp riêng. Tệp [TEAM.md](TEAM.md) ở thư mục gốc là bắt buộc và phải có đầy đủ danh sách thành viên.
 
 ## Bài tập
